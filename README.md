@@ -6,6 +6,6 @@ The project combines Elo ratings, a Random Forest model and Poisson-based score 
 
 <p align="center">
   <a href="">
-    <img src="https://img.shields.io/badge/🚀_Visit_Live_Site-Click_Here-1f6b45?style=for-the-badge" alt="Visit Live Site">
+    <img src="https://img.shields.io/badge/⚽_Visit_Live_Site-Click_Here-1f6b45?style=for-the-badge" alt="Visit Live Site">
   </a>
 </p>
